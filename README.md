@@ -147,8 +147,9 @@ Only extract archives from trusted sources. Inspect archive contents before extr
 
 ## License
 
-MIT License
+This project is licensed under the MIT License.
 
+See the [LICENSE](LICENSE) file for details.
 ## Author
 
 Developed as a Windows Batch automation utility for recursive WAR and JAR archive extraction.
